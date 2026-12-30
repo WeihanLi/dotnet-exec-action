@@ -1,4 +1,4 @@
-FROM weihanli/dotnet-exec:0.41.0
+FROM weihanli/dotnet-exec:0.42.0
 COPY entrypoint.sh /entrypoint.sh
 ENTRYPOINT ["/entrypoint.sh"]
 CMD ["--help"]
